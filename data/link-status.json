@@ -1,26 +1,21 @@
 {
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "total": 46,
   "broken": [
     {
       "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests",
       "status": 0,
-      "weeks": 3
+      "weeks": 4
+    },
+    {
+      "url": "https://cscaprep.academy/",
+      "status": 0,
+      "weeks": 1
     },
     {
       "url": "https://ipho-new.org/documentations",
       "status": 0,
-      "weeks": 3
-    },
-    {
-      "url": "https://www.icho.sk/competition-problems/",
-      "status": 0,
-      "weeks": 3
-    },
-    {
-      "url": "https://www.icho.sk/preparatory-problems/",
-      "status": 0,
-      "weeks": 3
+      "weeks": 4
     }
   ],
   "blocked": [
